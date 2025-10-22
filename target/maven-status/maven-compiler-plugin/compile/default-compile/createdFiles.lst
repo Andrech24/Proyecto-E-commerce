@@ -1,0 +1,12 @@
+com\dasudla\crm_app\model\Product.class
+com\dasudla\crm_app\model\OrderStatus.class
+com\dasudla\crm_app\model\Payment.class
+com\dasudla\crm_app\model\TaxIdType.class
+com\dasudla\crm_app\model\ModelSmokeTest.class
+com\dasudla\crm_app\model\Customer.class
+com\dasudla\crm_app\model\SaleOrder.class
+com\dasudla\crm_app\CrmAppApplication.class
+com\dasudla\crm_app\model\CustomerType.class
+com\dasudla\crm_app\model\Person.class
+com\dasudla\crm_app\model\PaymentMethod.class
+com\dasudla\crm_app\model\OrderLine.class
